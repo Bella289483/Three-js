@@ -1,3 +1,4 @@
+import'./style.css'
 import  * as Three from 'three';
 import{addDefaultMeshes} from './addDefaultMeshes.js'
 const scene = new Three.Scene();
